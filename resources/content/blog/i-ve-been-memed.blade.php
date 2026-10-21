@@ -5,6 +5,7 @@ updated: '2024-06-03'
 tags:
   - ministry
 description: 'My awesome team surprised me with an encouragement session and in the midst of people saying why they like me as their director, they presented me with a slideshow.'
+teaser_image: pages/1-s.jpg
 --}}
 <p>My awesome team surprised me with an encouragement session and in the midst of people saying why they like me as their director, they presented me with this.</p>
 

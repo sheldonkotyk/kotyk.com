@@ -5,6 +5,7 @@ updated: '2022-08-31'
 tags:
   - faith
 description: 'Empathy is the bridge between followers of Jesus and a world that has turned its back on Christianity.'
+teaser_image: pages/empathy.jpg
 --}}
 <x-content.image-with-caption image="pages/empathy.jpg" />
 

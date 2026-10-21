@@ -74,7 +74,7 @@ new class extends Component
 
             <section class="mt-20" aria-labelledby="latest-writing">
                 <h2 id="latest-writing" class="font-semiwide text-3xl md:text-4xl font-bold tracking-tight">The latest writing</h2>
-                <p class="mt-2 font-serif italic text-zinc-600 dark:text-zinc-400">The first few lines of each are on the back.</p>
+                <p class="mt-2 font-serif italic text-zinc-600 dark:text-zinc-400">Very occasionally.</p>
                 {{-- Real writing only: no Midjourney experiments, and nothing
                      too short to read as a post. --}}
                 <x-home.postcards :posts="$content->writing()->filter(fn ($post) => $post->words >= 150)->take(4)" class="mt-8" />
