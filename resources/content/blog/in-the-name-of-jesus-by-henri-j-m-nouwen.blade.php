@@ -6,6 +6,7 @@ tags:
   - faith
   - book-review
 description: 'This small book packs a big punch/hug.'
+teaser_image: 'pages/mzgwzgm4zdktndgxyy00zde4ltkxnjitzwnknty4ogy5oge4l2ltzy9ibg9nl2ltz18ymja5lmpwzwc=.jpg'
 --}}
 <x-content.image-with-caption image="pages/mzgwzgm4zdktndgxyy00zde4ltkxnjitzwnknty4ogy5oge4l2ltzy9ibg9nl2ltz18ymja5lmpwzwc=.jpg" />
 
