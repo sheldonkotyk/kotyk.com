@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "092543e90d6c4f3e60e1cd22952547bb",
+    "content-hash": "f99aa7f97ff7e984e8b8f9d05570d1c1",
     "packages": [
         {
             "name": "abigah/bot-cop-traffic-client",
@@ -11445,8 +11445,11 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.2"
+        "php": "^8.5"
     },
     "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.5.0"
+    },
     "plugin-api-version": "2.11.0"
 }

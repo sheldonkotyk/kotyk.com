@@ -8,7 +8,7 @@
         "blog"
     ],
     "require": {
-        "php": "^8.2",
+        "php": "^8.5",
         "abigah/bot-cop-traffic-client": "dev-main",
         "aws/aws-sdk-php": "^3.394",
         "laravel/framework": "^13.0",
@@ -73,6 +73,9 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.5.0"
         }
     },
     "minimum-stability": "dev",
